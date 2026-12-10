@@ -7,10 +7,10 @@ image: andremaha/blog
 # Deploy to these servers.
 servers:
   web:
-    - 159.223.234.130
+    - 209.38.219.158
   # job:
   #   hosts:
-  #     - 159.223.234.130
+  #     - 209.38.219.158
   #   cmd: bin/jobs
 
 # Enable SSL auto certification via Let's Encrypt.
@@ -49,3 +49,5 @@ asset_path: /rails/public/assets
 # Configure the image builder.
 builder:
   arch: amd64
+  remote: ssh://root@209.38.219.158
+  local: false
