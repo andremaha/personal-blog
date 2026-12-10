@@ -1,12 +1,13 @@
 module PostsHelper
-  AFFILIATE_HOST = "klap.app".freeze
+  # Any outbound link carrying our referral parameter counts as an affiliate link.
+  AFFILIATE_PARAM = /[?&]via=andrey\b/
 
   class Renderer < Redcarpet::Render::HTML
     # Affiliate links must carry rel="sponsored" (Google's link-attribute guidance).
     def link(link, title, content)
       attrs = { href: link }
       attrs[:title] = title if title.present?
-      if URI.parse(link.to_s).host.to_s.end_with?(AFFILIATE_HOST)
+      if URI.parse(link.to_s).host.present? && link.to_s.match?(AFFILIATE_PARAM)
         attrs[:rel] = "sponsored noopener"
         attrs[:target] = "_blank"
       end
@@ -26,6 +27,6 @@ module PostsHelper
   end
 
   def affiliate_post?(post)
-    post.body.to_s.include?("#{AFFILIATE_HOST}?via=") || post.body.to_s.include?("#{AFFILIATE_HOST}/pricing?via=")
+    post.body.to_s.match?(AFFILIATE_PARAM)
   end
 end
