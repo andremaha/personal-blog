@@ -1,4 +1,20 @@
 <% content_for(:title, "#{@post.title} — #{site.title}") %>
+<% content_for(:description, @post.excerpt) if @post.excerpt.present? %>
+<% content_for(:head) do %>
+  <link rel="canonical" href="<%= post_url(slug: @post.slug) %>">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="<%= @post.title %>">
+  <meta property="og:description" content="<%= @post.excerpt %>">
+  <meta property="og:url" content="<%= post_url(slug: @post.slug) %>">
+  <% if @post.published_at %>
+    <meta property="article:published_time" content="<%= @post.published_at.iso8601 %>">
+    <script type="application/ld+json"><%= raw({ "@context" => "https://schema.org", "@type" => "BlogPosting",
+      "headline" => @post.title, "description" => @post.excerpt.to_s,
+      "datePublished" => @post.published_at.iso8601, "dateModified" => @post.updated_at.iso8601,
+      "author" => { "@type" => "Person", "name" => "Andrey Esaulov" },
+      "mainEntityOfPage" => post_url(slug: @post.slug) }.to_json.gsub("</", "<\\/")) %></script>
+  <% end %>
+<% end %>
 
 <article>
   <header class="mb-8">
@@ -12,8 +28,14 @@
     <% end %>
   </header>
 
+  <% if affiliate_post?(@post) %>
+    <p class="mb-8 text-sm text-gray-500 italic border-l-2 border-gray-200 pl-3">
+      Disclosure: this post contains affiliate links. If you sign up for Klap through them, I earn a commission at no extra cost to you.
+    </p>
+  <% end %>
+
   <div class="prose prose-gray max-w-none">
-    <%= simple_format(@post.body) %>
+    <%= markdown(@post.body) %>
   </div>
 
   <div class="mt-12 pt-8 border-t border-gray-100">

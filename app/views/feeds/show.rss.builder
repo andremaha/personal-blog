@@ -9,7 +9,7 @@ xml.rss version: "2.0", "xmlns:atom" => "http://www.w3.org/2005/Atom" do
     @posts.each do |post|
       xml.item do
         xml.title post.title
-        xml.description simple_format(post.body)
+        xml.description markdown(post.body)
         xml.pubDate post.published_at.to_fs(:rfc822)
         xml.link post_url(slug: post.slug)
         xml.guid post_url(slug: post.slug)
