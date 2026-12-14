@@ -27,6 +27,17 @@
   color: var(--color-gray-600);
 }
 
+/* Post images (e.g. app screenshots): keep tall phone shots from filling the screen */
+.prose img {
+  display: block;
+  width: 100%;
+  max-width: 20rem;
+  height: auto;
+  margin: 2em auto;
+  border-radius: 1rem;
+  box-shadow: 0 1px 3px rgb(0 0 0 / 0.08), 0 8px 24px rgb(0 0 0 / 0.08);
+}
+
 /* Remove default link underlines outside prose */
 a {
   text-decoration: none;
