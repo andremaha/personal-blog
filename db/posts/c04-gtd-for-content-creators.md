@@ -1,7 +1,7 @@
 ---
 title: "GTD for Content Creators: Getting from Idea to Published"
 slug: "gtd-for-content-creators"
-published_at: "2026-12-26T09:00:00Z"
+published_at: "2026-11-03T09:00:00Z"
 excerpt: "How to use GTD as a content creator: capture ideas, define each piece as a project, batch clips by context, and keep publishing without carrying it all in your head."
 ---
 

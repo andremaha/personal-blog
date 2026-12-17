@@ -1,7 +1,7 @@
 ---
 title: "A Tickler File for Content: How to Bring Back Your Best Clips"
 slug: "content-tickler-file-evergreen-clips"
-published_at: "2027-01-13T09:00:00Z"
+published_at: "2026-11-29T09:00:00Z"
 excerpt: "Use the 43 folders idea to resurface evergreen clips, articles and streams at the right time, so that your best short-form content gets more than one day."
 ---
 

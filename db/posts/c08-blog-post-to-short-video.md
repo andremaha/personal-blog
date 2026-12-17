@@ -1,7 +1,7 @@
 ---
 title: "How to Turn a Blog Post into Short-Form Video (Without Reading It Aloud)"
 slug: "blog-post-to-short-video"
-published_at: "2027-01-07T09:00:00Z"
+published_at: "2026-11-19T09:00:00Z"
 excerpt: "A step-by-step guide for writers: pull the claims out of an article, rewrite them for speaking, record several short videos in one go and link back."
 ---
 

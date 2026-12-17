@@ -1,7 +1,7 @@
 ---
 title: "Never Run Out of Content Ideas: An Idea Bank Built on GTD"
 slug: "content-idea-capture-gtd"
-published_at: "2027-01-10T09:00:00Z"
+published_at: "2026-11-24T09:00:00Z"
 excerpt: "Build a content idea bank with GTD: what to capture, how to write ideas you'll still understand later, and how to pick the next stream, article or clip."
 ---
 

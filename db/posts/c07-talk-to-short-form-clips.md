@@ -1,7 +1,7 @@
 ---
 title: "How to Turn a Talk or Presentation into Short-Form Clips"
 slug: "talk-to-short-form-clips"
-published_at: "2027-01-04T09:00:00Z"
+published_at: "2026-11-11T09:00:00Z"
 excerpt: "Give a talk once, use it for weeks: how to record a presentation for vertical video, which moments to cut, and how to handle slides, sound and permission."
 ---
 

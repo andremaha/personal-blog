@@ -1,7 +1,7 @@
 ---
 title: "Your First 30 Days as a Content Creator: A Week-by-Week Plan"
 slug: "first-30-days-content-creator"
-published_at: "2026-12-29T09:00:00Z"
+published_at: "2026-12-16T09:00:00Z"
 excerpt: "A realistic 30-day plan for new content creators: four long pieces, about ten short clips, one platform at a time, and what to ignore along the way."
 ---
 

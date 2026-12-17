@@ -1,7 +1,7 @@
 ---
 title: "The Attention Economy, Explained for People Who Make Things"
 slug: "attention-economy-for-creators"
-published_at: "2026-12-17T09:00:00Z"
+published_at: "2026-10-13T09:00:00Z"
 excerpt: "What the attention economy means if you create content: where the idea comes from, why your own attention is the scarce part, and how repurposing helps."
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "How to Structure a Livestream So It's Easy to Clip"
 slug: "structure-a-stream-for-clips"
-published_at: "2027-01-01T09:00:00Z"
+published_at: "2026-11-06T09:00:00Z"
 excerpt: "How to plan a livestream that turns into good short-form clips: segments, clean openings, repeating questions aloud, and markers, without sounding scripted."
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "How to Make Short-Form Video Without Losing Your Day to the Feed"
 slug: "protect-your-attention-as-a-creator"
-published_at: "2027-01-16T09:00:00Z"
+published_at: "2026-12-04T09:00:00Z"
 excerpt: "Posting to TikTok, Reels and Shorts means opening apps built to keep you there. Practical rules for creators who want to publish, research and leave."
 ---
 

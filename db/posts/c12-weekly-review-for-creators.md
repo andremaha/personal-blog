@@ -1,7 +1,7 @@
 ---
 title: "The Weekly Review for Creators: A 45-Minute Checklist"
 slug: "weekly-review-for-creators"
-published_at: "2027-01-19T09:00:00Z"
+published_at: "2026-12-11T09:00:00Z"
 excerpt: "A weekly review checklist for content creators: clear loose ends, check every stream, article and clip in progress, and pick next week's one long piece."
 ---
 

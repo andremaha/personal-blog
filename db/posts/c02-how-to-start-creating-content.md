@@ -1,7 +1,7 @@
 ---
 title: "How to Start Creating Content: Stream, Talk or Write First?"
 slug: "how-to-start-creating-content"
-published_at: "2026-12-20T09:00:00Z"
+published_at: "2026-10-20T09:00:00Z"
 excerpt: "A beginner's guide to starting as a content creator: choose streaming, talking or writing as your main format, then let short-form clips come from it."
 ---
 

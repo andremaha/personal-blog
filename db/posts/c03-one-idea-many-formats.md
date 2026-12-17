@@ -1,7 +1,7 @@
 ---
 title: "One Idea, Many Formats: A Repurposing Map for New Creators"
 slug: "one-idea-many-formats"
-published_at: "2026-12-23T09:00:00Z"
+published_at: "2026-10-27T09:00:00Z"
 excerpt: "How to repurpose one idea across a stream, a talk, an article and short-form clips without repeating yourself, with a worked example you can copy."
 ---
 
